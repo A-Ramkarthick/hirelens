@@ -1,0 +1,301 @@
+candidate_id,role_applied,skill_score,experience_years,education_level,college_tier,interview_score,gender,age_band,referral,decision,created_at
+TEST-0001,Machine Learning Engineer,89,3.2,Masters,1,8.5,F,25-34,No,Selected,2025-01-15T09:15:22.102102
+TEST-0002,Backend Developer,76,5.1,Bachelors,2,7.2,M,35-44,Yes,Selected,2025-01-16T10:22:33.102102
+TEST-0003,Frontend Developer,82,2.8,Bachelors,1,8.0,F,25-34,No,Selected,2025-01-17T11:33:44.102102
+TEST-0004,DevOps Engineer,71,7.3,Bachelors,2,6.8,M,35-44,Yes,Rejected,2025-01-18T12:44:55.102102
+TEST-0005,Data Scientist,93,4.5,PhD,1,9.2,M,25-34,No,Selected,2025-01-19T13:55:11.102102
+TEST-0006,Product Manager,68,6.2,MBA,1,7.5,F,35-44,Yes,Selected,2025-01-20T14:11:22.102102
+TEST-0007,UI/UX Designer,79,3.9,Bachelors,2,7.8,F,25-34,No,Selected,2025-01-21T15:22:33.102102
+TEST-0008,Full Stack Developer,85,4.2,Masters,1,8.3,M,25-34,No,Selected,2025-01-22T16:33:44.102102
+TEST-0009,Security Analyst,73,8.1,Bachelors,3,7.1,M,45-54,No,Rejected,2025-01-23T09:44:55.102102
+TEST-0010,Cloud Architect,91,9.5,Masters,1,9.0,M,35-44,Yes,Selected,2025-01-24T10:55:11.102102
+TEST-0011,QA Engineer,64,3.5,Bachelors,3,6.2,F,25-34,No,Rejected,2025-01-25T11:11:22.102102
+TEST-0012,Business Analyst,77,4.8,MBA,2,7.6,F,25-34,Yes,Selected,2025-01-26T12:22:33.102102
+TEST-0013,Mobile Developer,88,5.3,Bachelors,1,8.7,M,25-34,No,Selected,2025-01-27T13:33:44.102102
+TEST-0014,Data Analyst,70,2.2,Bachelors,2,6.9,F,25-34,No,Rejected,2025-01-28T14:44:55.102102
+TEST-0015,System Administrator,66,10.2,Bachelors,3,6.5,M,45-54,Yes,Rejected,2025-01-29T15:55:11.102102
+TEST-0016,Network Engineer,81,6.7,Masters,2,8.1,M,35-44,No,Selected,2025-01-30T16:11:22.102102
+TEST-0017,AI Research Scientist,95,5.8,PhD,1,9.5,M,25-34,No,Selected,2025-02-01T09:22:33.102102
+TEST-0018,Technical Writer,72,4.1,Bachelors,2,7.0,F,25-34,No,Rejected,2025-02-02T10:33:44.102102
+TEST-0019,Scrum Master,75,7.9,MBA,2,7.4,F,35-44,Yes,Selected,2025-02-03T11:44:55.102102
+TEST-0020,Database Administrator,83,8.6,Bachelors,2,8.2,M,35-44,Yes,Selected,2025-02-04T12:55:11.102102
+TEST-0021,Software Architect,92,11.3,Masters,1,9.1,M,45-54,No,Selected,2025-02-05T13:11:22.102102
+TEST-0022,UX Researcher,69,3.4,Masters,2,6.8,F,25-34,No,Rejected,2025-02-06T14:22:33.102102
+TEST-0023,Site Reliability Engineer,87,5.9,Bachelors,1,8.6,M,25-34,Yes,Selected,2025-02-07T15:33:44.102102
+TEST-0024,Marketing Analyst,63,2.7,Bachelors,3,6.1,F,25-34,No,Rejected,2025-02-08T16:44:55.102102
+TEST-0025,Sales Engineer,78,6.4,Bachelors,2,7.7,M,35-44,Yes,Selected,2025-02-09T09:55:11.102102
+TEST-0026,Blockchain Developer,90,4.6,Masters,1,8.9,M,25-34,No,Selected,2025-02-10T10:11:22.102102
+TEST-0027,AR/VR Developer,84,3.7,Bachelors,1,8.4,F,25-34,No,Selected,2025-02-11T11:22:33.102102
+TEST-0028,Penetration Tester,80,7.2,Bachelors,2,7.9,M,35-44,No,Selected,2025-02-12T12:33:44.102102
+TEST-0029,IT Support Specialist,58,1.8,Bachelors,3,5.8,F,25-34,No,Rejected,2025-02-13T13:44:55.102102
+TEST-0030,Engineering Manager,86,12.5,Masters,1,8.8,M,45-54,Yes,Selected,2025-02-14T14:55:11.102102
+TEST-0031,Game Developer,82,4.9,Bachelors,2,8.1,M,25-34,No,Selected,2025-02-15T15:11:22.102102
+TEST-0032,Digital Marketing Manager,71,5.6,MBA,2,7.2,F,35-44,Yes,Rejected,2025-02-16T16:22:33.102102
+TEST-0033,iOS Developer,88,3.8,Bachelors,1,8.7,F,25-34,No,Selected,2025-02-17T09:33:44.102102
+TEST-0034,Android Developer,87,4.1,Bachelors,1,8.6,M,25-34,No,Selected,2025-02-18T10:44:55.102102
+TEST-0035,Technical Lead,91,9.8,Masters,1,9.0,M,35-44,Yes,Selected,2025-02-19T11:55:11.102102
+TEST-0036,Infrastructure Engineer,79,6.9,Bachelors,2,7.8,M,35-44,No,Selected,2025-02-20T12:11:22.102102
+TEST-0037,Data Engineer,85,5.4,Masters,1,8.5,F,25-34,No,Selected,2025-02-21T13:22:33.102102
+TEST-0038,Content Strategist,67,3.2,Bachelors,3,6.6,F,25-34,No,Rejected,2025-02-22T14:33:44.102102
+TEST-0039,Solutions Architect,93,10.7,Masters,1,9.3,M,35-44,Yes,Selected,2025-02-23T15:44:55.102102
+TEST-0040,Web Developer,74,2.9,Bachelors,2,7.3,M,25-34,No,Rejected,2025-02-24T16:55:11.102102
+TEST-0041,Business Intelligence Analyst,81,5.2,Masters,2,8.0,F,25-34,Yes,Selected,2025-02-25T09:11:22.102102
+TEST-0042,Cybersecurity Engineer,89,7.4,Masters,1,8.8,M,35-44,No,Selected,2025-02-26T10:22:33.102102
+TEST-0043,Research Engineer,90,6.1,PhD,1,9.0,M,25-34,No,Selected,2025-02-27T11:33:44.102102
+TEST-0044,Platform Engineer,83,5.7,Bachelors,2,8.2,M,25-34,Yes,Selected,2025-02-28T12:44:55.102102
+TEST-0045,Release Manager,76,8.3,Bachelors,2,7.5,F,35-44,Yes,Selected,2025-03-01T13:55:11.102102
+TEST-0046,API Developer,84,4.3,Bachelors,1,8.3,M,25-34,No,Selected,2025-03-02T14:11:22.102102
+TEST-0047,Machine Learning Ops,87,5.1,Masters,1,8.6,F,25-34,No,Selected,2025-03-03T15:22:33.102102
+TEST-0048,Growth Hacker,70,3.6,Bachelors,3,6.9,M,25-34,No,Rejected,2025-03-04T16:33:44.102102
+TEST-0049,CTO,94,15.2,Masters,1,9.4,M,45-54,Yes,Selected,2025-03-05T09:44:55.102102
+TEST-0050,VP Engineering,92,13.8,Masters,1,9.2,M,45-54,Yes,Selected,2025-03-06T10:55:11.102102
+TEST-0051,Backend Developer,78,4.7,Bachelors,2,7.7,F,25-34,No,Selected,2025-03-07T11:11:22.102102
+TEST-0052,Frontend Developer,80,3.5,Bachelors,1,7.9,M,25-34,No,Selected,2025-03-08T12:22:33.102102
+TEST-0053,Data Analyst,68,2.8,Bachelors,3,6.7,F,25-34,No,Rejected,2025-03-09T13:33:44.102102
+TEST-0054,Product Designer,85,4.9,Bachelors,1,8.4,F,25-34,Yes,Selected,2025-03-10T14:44:55.102102
+TEST-0055,Technical Recruiter,72,5.8,MBA,2,7.1,F,35-44,Yes,Rejected,2025-03-11T15:55:11.102102
+TEST-0056,DevOps Engineer,86,6.4,Masters,1,8.5,M,35-44,No,Selected,2025-03-12T16:11:22.102102
+TEST-0057,Automation Engineer,82,5.6,Bachelors,2,8.1,M,25-34,Yes,Selected,2025-03-13T09:22:33.102102
+TEST-0058,Performance Engineer,79,7.1,Bachelors,2,7.8,M,35-44,No,Selected,2025-03-14T10:33:44.102102
+TEST-0059,Compliance Officer,65,9.2,MBA,2,6.4,F,45-54,Yes,Rejected,2025-03-15T11:44:55.102102
+TEST-0060,Chief Data Officer,95,16.5,PhD,1,9.5,M,55-64,Yes,Selected,2025-03-16T12:55:11.102102
+TEST-0061,Computer Vision Engineer,91,5.3,PhD,1,9.1,M,25-34,No,Selected,2025-03-17T13:11:22.102102
+TEST-0062,NLP Engineer,90,4.8,Masters,1,8.9,F,25-34,No,Selected,2025-03-18T14:22:33.102102
+TEST-0063,Robotics Engineer,88,6.2,Masters,1,8.7,M,25-34,No,Selected,2025-03-19T15:33:44.102102
+TEST-0064,Embedded Systems Engineer,83,7.9,Bachelors,2,8.2,M,35-44,Yes,Selected,2025-03-20T16:44:55.102102
+TEST-0065,Firmware Engineer,81,8.4,Bachelors,2,8.0,M,35-44,No,Selected,2025-03-21T09:55:11.102102
+TEST-0066,Hardware Engineer,77,9.1,Masters,2,7.6,M,45-54,No,Rejected,2025-03-22T10:11:22.102102
+TEST-0067,Quantum Computing Researcher,96,6.7,PhD,1,9.6,M,25-34,No,Selected,2025-03-23T11:22:33.102102
+TEST-0068,Bioinformatics Analyst,87,4.5,PhD,1,8.6,F,25-34,No,Selected,2025-03-24T12:33:44.102102
+TEST-0069,Computational Biologist,89,5.9,PhD,1,8.8,F,25-34,No,Selected,2025-03-25T13:44:55.102102
+TEST-0070,Systems Engineer,80,8.7,Masters,2,7.9,M,35-44,Yes,Selected,2025-03-26T14:55:11.102102
+TEST-0071,Integration Engineer,78,6.5,Bachelors,2,7.7,M,35-44,No,Selected,2025-03-27T15:11:22.102102
+TEST-0072,Application Developer,76,4.2,Bachelors,2,7.5,F,25-34,No,Rejected,2025-03-28T16:22:33.102102
+TEST-0073,Solutions Engineer,84,7.3,Masters,1,8.3,M,35-44,Yes,Selected,2025-03-29T09:33:44.102102
+TEST-0074,Customer Success Engineer,73,5.4,Bachelors,2,7.2,F,25-34,Yes,Rejected,2025-03-30T10:44:55.102102
+TEST-0075,Staff Engineer,93,11.9,Masters,1,9.2,M,35-44,No,Selected,2025-03-31T11:55:11.102102
+TEST-0076,Principal Engineer,94,14.3,Masters,1,9.4,M,45-54,Yes,Selected,2025-04-01T12:11:22.102102
+TEST-0077,Distinguished Engineer,97,18.7,PhD,1,9.7,M,45-54,No,Selected,2025-04-02T13:22:33.102102
+TEST-0078,Engineering Director,91,12.4,Masters,1,9.0,F,45-54,Yes,Selected,2025-04-03T14:33:44.102102
+TEST-0079,Technical Program Manager,82,8.8,MBA,1,8.1,F,35-44,Yes,Selected,2025-04-04T15:44:55.102102
+TEST-0080,Program Manager,79,7.6,MBA,2,7.8,F,35-44,Yes,Selected,2025-04-05T16:55:11.102102
+TEST-0081,Agile Coach,75,9.3,MBA,2,7.4,M,45-54,Yes,Rejected,2025-04-06T09:11:22.102102
+TEST-0082,Test Engineer,71,4.7,Bachelors,2,7.0,F,25-34,No,Rejected,2025-04-07T10:22:33.102102
+TEST-0083,SDET,85,5.2,Bachelors,1,8.4,M,25-34,No,Selected,2025-04-08T11:33:44.102102
+TEST-0084,QA Lead,80,8.9,Masters,2,7.9,F,35-44,Yes,Selected,2025-04-09T12:44:55.102102
+TEST-0085,Reliability Engineer,86,6.8,Masters,1,8.5,M,35-44,No,Selected,2025-04-10T13:55:11.102102
+TEST-0086,Production Engineer,83,7.2,Bachelors,2,8.2,M,35-44,Yes,Selected,2025-04-11T14:11:22.102102
+TEST-0087,Build Engineer,77,5.9,Bachelors,2,7.6,M,25-34,No,Rejected,2025-04-12T15:22:33.102102
+TEST-0088,Configuration Manager,74,10.5,Bachelors,3,7.3,F,45-54,Yes,Rejected,2025-04-13T16:33:44.102102
+TEST-0089,Security Operations Analyst,81,6.1,Bachelors,2,8.0,M,25-34,No,Selected,2025-04-14T09:44:55.102102
+TEST-0090,Incident Response Analyst,78,5.7,Bachelors,2,7.7,F,25-34,No,Selected,2025-04-15T10:55:11.102102
+TEST-0091,Threat Intelligence Analyst,84,6.9,Masters,1,8.3,M,35-44,No,Selected,2025-04-16T11:11:22.102102
+TEST-0092,Malware Analyst,82,7.4,Masters,2,8.1,M,35-44,No,Selected,2025-04-17T12:22:33.102102
+TEST-0093,SOC Manager,88,10.8,Masters,1,8.7,M,45-54,Yes,Selected,2025-04-18T13:33:44.102102
+TEST-0094,CISO,93,17.2,Masters,1,9.3,M,45-54,Yes,Selected,2025-04-19T14:44:55.102102
+TEST-0095,Privacy Officer,76,11.6,MBA,2,7.5,F,45-54,Yes,Rejected,2025-04-20T15:55:11.102102
+TEST-0096,Data Protection Officer,79,9.7,MBA,2,7.8,F,45-54,Yes,Selected,2025-04-21T16:11:22.102102
+TEST-0097,Compliance Analyst,68,4.3,Bachelors,3,6.7,F,25-34,No,Rejected,2025-04-22T09:22:33.102102
+TEST-0098,Risk Analyst,72,5.8,Masters,2,7.1,F,25-34,Yes,Rejected,2025-04-23T10:33:44.102102
+TEST-0099,Information Security Manager,87,9.4,Masters,1,8.6,M,35-44,Yes,Selected,2025-04-24T11:44:55.102102
+TEST-0100,Identity Access Manager,80,8.2,Bachelors,2,7.9,M,35-44,Yes,Selected,2025-04-25T12:55:11.102102
+TEST-0101,Cloud Security Engineer,89,6.3,Masters,1,8.8,M,25-34,No,Selected,2025-04-26T13:11:22.102102
+TEST-0102,Application Security Engineer,86,5.5,Masters,1,8.5,F,25-34,No,Selected,2025-04-27T14:22:33.102102
+TEST-0103,Network Security Engineer,84,7.8,Bachelors,2,8.3,M,35-44,No,Selected,2025-04-28T15:33:44.102102
+TEST-0104,Cryptography Engineer,92,6.6,PhD,1,9.1,M,25-34,No,Selected,2025-04-29T16:44:55.102102
+TEST-0105,Security Researcher,91,7.1,PhD,1,9.0,F,25-34,No,Selected,2025-04-30T09:55:11.102102
+TEST-0106,Red Team Lead,88,9.9,Masters,1,8.7,M,35-44,Yes,Selected,2025-05-01T10:11:22.102102
+TEST-0107,Blue Team Lead,87,10.2,Masters,1,8.6,M,35-44,Yes,Selected,2025-05-02T11:22:33.102102
+TEST-0108,Vulnerability Analyst,79,6.4,Bachelors,2,7.8,F,25-34,No,Selected,2025-05-03T12:33:44.102102
+TEST-0109,Forensics Analyst,81,7.9,Masters,2,8.0,M,35-44,No,Selected,2025-05-04T13:44:55.102102
+TEST-0110,GRC Analyst,73,5.1,Bachelors,2,7.2,F,25-34,Yes,Rejected,2025-05-05T14:55:11.102102
+TEST-0111,IT Auditor,70,8.6,MBA,3,6.9,M,45-54,Yes,Rejected,2025-05-06T15:11:22.102102
+TEST-0112,Systems Analyst,75,6.7,Bachelors,2,7.4,F,35-44,No,Rejected,2025-05-07T16:22:33.102102
+TEST-0113,Technology Consultant,82,9.1,MBA,1,8.1,M,35-44,Yes,Selected,2025-05-08T09:33:44.102102
+TEST-0114,Enterprise Architect,90,13.5,Masters,1,8.9,M,45-54,Yes,Selected,2025-05-09T10:44:55.102102
+TEST-0115,Integration Architect,85,10.7,Masters,1,8.4,M,35-44,No,Selected,2025-05-10T11:55:11.102102
+TEST-0116,Data Architect,88,11.2,Masters,1,8.7,M,45-54,Yes,Selected,2025-05-11T12:11:22.102102
+TEST-0117,Infrastructure Architect,86,12.8,Masters,1,8.5,M,45-54,Yes,Selected,2025-05-12T13:22:33.102102
+TEST-0118,Business Architect,78,10.4,MBA,2,7.7,F,45-54,Yes,Rejected,2025-05-13T14:33:44.102102
+TEST-0119,Technical Consultant,81,8.3,Masters,2,8.0,M,35-44,Yes,Selected,2025-05-14T15:44:55.102102
+TEST-0120,Implementation Specialist,74,5.9,Bachelors,2,7.3,F,25-34,Yes,Rejected,2025-05-15T16:55:11.102102
+TEST-0121,Migration Specialist,80,7.5,Bachelors,2,7.9,M,35-44,No,Selected,2025-05-16T09:11:22.102102
+TEST-0122,Transformation Lead,87,11.9,MBA,1,8.6,M,45-54,Yes,Selected,2025-05-17T10:22:33.102102
+TEST-0123,Change Manager,72,8.7,MBA,2,7.1,F,35-44,Yes,Rejected,2025-05-18T11:33:44.102102
+TEST-0124,Portfolio Manager,77,9.8,MBA,2,7.6,F,45-54,Yes,Rejected,2025-05-19T12:44:55.102102
+TEST-0125,Strategy Consultant,85,10.3,MBA,1,8.4,M,35-44,Yes,Selected,2025-05-20T13:55:11.102102
+TEST-0126,Innovation Manager,83,8.9,MBA,1,8.2,F,35-44,Yes,Selected,2025-05-21T14:11:22.102102
+TEST-0127,Digital Transformation Lead,89,12.6,MBA,1,8.8,M,45-54,Yes,Selected,2025-05-22T15:22:33.102102
+TEST-0128,Technology Advisor,91,15.8,Masters,1,9.0,M,45-54,Yes,Selected,2025-05-23T16:33:44.102102
+TEST-0129,Chief Architect,94,17.9,Masters,1,9.4,M,55-64,Yes,Selected,2025-05-24T09:44:55.102102
+TEST-0130,Head of Engineering,93,16.4,Masters,1,9.3,M,45-54,Yes,Selected,2025-05-25T10:55:11.102102
+TEST-0131,Head of Product,90,14.7,MBA,1,8.9,F,45-54,Yes,Selected,2025-05-26T11:11:22.102102
+TEST-0132,Head of Design,86,13.2,Masters,1,8.5,F,45-54,Yes,Selected,2025-05-27T12:22:33.102102
+TEST-0133,Head of Data,92,15.3,PhD,1,9.2,M,45-54,Yes,Selected,2025-05-28T13:33:44.102102
+TEST-0134,Head of Security,91,16.9,Masters,1,9.1,M,45-54,Yes,Selected,2025-05-29T14:44:55.102102
+TEST-0135,Head of Infrastructure,88,14.1,Masters,1,8.7,M,45-54,Yes,Selected,2025-05-30T15:55:11.102102
+TEST-0136,Head of Quality,84,12.7,Masters,2,8.3,F,45-54,Yes,Selected,2025-05-31T16:11:22.102102
+TEST-0137,Head of DevOps,89,13.9,Masters,1,8.8,M,45-54,Yes,Selected,2025-06-01T09:22:33.102102
+TEST-0138,Head of Analytics,87,11.8,PhD,1,8.6,F,35-44,Yes,Selected,2025-06-02T10:33:44.102102
+TEST-0139,Head of AI,95,12.4,PhD,1,9.5,M,35-44,Yes,Selected,2025-06-03T11:44:55.102102
+TEST-0140,Head of Research,94,14.9,PhD,1,9.4,M,45-54,Yes,Selected,2025-06-04T12:55:11.102102
+TEST-0141,Frontend Developer,79,3.8,Bachelors,2,7.8,F,25-34,No,Selected,2025-06-05T13:11:22.102102
+TEST-0142,Backend Developer,81,4.6,Bachelors,1,8.0,M,25-34,No,Selected,2025-06-06T14:22:33.102102
+TEST-0143,Full Stack Developer,85,5.1,Masters,1,8.4,M,25-34,Yes,Selected,2025-06-07T15:33:44.102102
+TEST-0144,Mobile Developer,83,4.4,Bachelors,1,8.2,F,25-34,No,Selected,2025-06-08T16:44:55.102102
+TEST-0145,Game Developer,80,5.7,Bachelors,2,7.9,M,25-34,No,Selected,2025-06-09T09:55:11.102102
+TEST-0146,Graphics Programmer,86,6.2,Masters,1,8.5,M,25-34,No,Selected,2025-06-10T10:11:22.102102
+TEST-0147,Audio Engineer,76,7.4,Bachelors,2,7.5,M,35-44,No,Rejected,2025-06-11T11:22:33.102102
+TEST-0148,3D Artist,74,4.9,Bachelors,2,7.3,F,25-34,No,Rejected,2025-06-12T12:33:44.102102
+TEST-0149,Animation Director,82,9.6,Masters,1,8.1,M,35-44,Yes,Selected,2025-06-13T13:44:55.102102
+TEST-0150,VFX Artist,78,6.8,Bachelors,2,7.7,F,25-34,No,Selected,2025-06-14T14:55:11.102102
+TEST-0151,Concept Artist,71,5.3,Bachelors,3,7.0,F,25-34,No,Rejected,2025-06-15T15:11:22.102102
+TEST-0152,Character Designer,77,6.1,Bachelors,2,7.6,F,25-34,No,Selected,2025-06-16T16:22:33.102102
+TEST-0153,Level Designer,75,5.8,Bachelors,2,7.4,M,25-34,No,Rejected,2025-06-17T09:33:44.102102
+TEST-0154,Game Designer,84,7.2,Masters,1,8.3,M,25-34,Yes,Selected,2025-06-18T10:44:55.102102
+TEST-0155,Narrative Designer,73,4.7,Bachelors,2,7.2,F,25-34,No,Rejected,2025-06-19T11:55:11.102102
+TEST-0156,Systems Designer,81,6.5,Bachelors,2,8.0,M,25-34,No,Selected,2025-06-20T12:11:22.102102
+TEST-0157,Economy Designer,79,7.9,Masters,2,7.8,M,35-44,Yes,Selected,2025-06-21T13:22:33.102102
+TEST-0158,Technical Designer,83,5.4,Bachelors,1,8.2,M,25-34,No,Selected,2025-06-22T14:33:44.102102
+TEST-0159,Producer,87,10.5,MBA,1,8.6,F,35-44,Yes,Selected,2025-06-23T15:44:55.102102
+TEST-0160,Executive Producer,92,14.8,MBA,1,9.2,M,45-54,Yes,Selected,2025-06-24T16:55:11.102102
+TEST-0161,Community Manager,69,4.2,Bachelors,3,6.8,F,25-34,No,Rejected,2025-06-25T09:11:22.102102
+TEST-0162,Social Media Manager,72,5.6,Bachelors,2,7.1,F,25-34,Yes,Rejected,2025-06-26T10:22:33.102102
+TEST-0163,Content Creator,68,3.9,Bachelors,3,6.7,F,25-34,No,Rejected,2025-06-27T11:33:44.102102
+TEST-0164,Influencer Marketing Manager,74,6.3,MBA,2,7.3,F,25-34,Yes,Rejected,2025-06-28T12:44:55.102102
+TEST-0165,Brand Manager,80,8.1,MBA,2,7.9,F,35-44,Yes,Selected,2025-06-29T13:55:11.102102
+TEST-0166,Marketing Manager,82,9.4,MBA,1,8.1,F,35-44,Yes,Selected,2025-06-30T14:11:22.102102
+TEST-0167,Growth Manager,85,7.7,MBA,1,8.4,M,35-44,Yes,Selected,2025-07-01T15:22:33.102102
+TEST-0168,Performance Marketing Manager,83,6.9,MBA,2,8.2,M,25-34,Yes,Selected,2025-07-02T16:33:44.102102
+TEST-0169,SEO Specialist,70,4.8,Bachelors,3,6.9,F,25-34,No,Rejected,2025-07-03T09:44:55.102102
+TEST-0170,SEM Specialist,73,5.2,Bachelors,2,7.2,M,25-34,No,Rejected,2025-07-04T10:55:11.102102
+TEST-0171,Analytics Manager,86,8.5,Masters,1,8.5,M,35-44,Yes,Selected,2025-07-05T11:11:22.102102
+TEST-0172,Conversion Rate Optimizer,78,6.6,Bachelors,2,7.7,F,25-34,No,Selected,2025-07-06T12:22:33.102102
+TEST-0173,Email Marketing Specialist,71,5.7,Bachelors,3,7.0,F,25-34,No,Rejected,2025-07-07T13:33:44.102102
+TEST-0174,Marketing Automation Specialist,77,6.2,Bachelors,2,7.6,M,25-34,Yes,Selected,2025-07-08T14:44:55.102102
+TEST-0175,CRM Manager,81,8.9,MBA,2,8.0,F,35-44,Yes,Selected,2025-07-09T15:55:11.102102
+TEST-0176,Customer Insights Manager,84,9.2,MBA,1,8.3,F,35-44,Yes,Selected,2025-07-10T16:11:22.102102
+TEST-0177,Market Research Analyst,74,5.4,Masters,2,7.3,F,25-34,No,Rejected,2025-07-11T09:22:33.102102
+TEST-0178,Competitive Intelligence Analyst,79,7.3,MBA,2,7.8,M,35-44,Yes,Selected,2025-07-12T10:33:44.102102
+TEST-0179,Sales Operations Manager,82,10.1,MBA,2,8.1,M,35-44,Yes,Selected,2025-07-13T11:44:55.102102
+TEST-0180,Revenue Operations Manager,85,9.7,MBA,1,8.4,M,35-44,Yes,Selected,2025-07-14T12:55:11.102102
+TEST-0181,Sales Engineer,80,7.1,Bachelors,2,7.9,M,35-44,Yes,Selected,2025-07-15T13:11:22.102102
+TEST-0182,Solutions Engineer,84,6.8,Masters,1,8.3,M,25-34,Yes,Selected,2025-07-16T14:22:33.102102
+TEST-0183,Pre-Sales Consultant,78,8.4,MBA,2,7.7,M,35-44,Yes,Selected,2025-07-17T15:33:44.102102
+TEST-0184,Account Executive,76,6.4,Bachelors,2,7.5,F,25-34,Yes,Rejected,2025-07-18T16:44:55.102102
+TEST-0185,Account Manager,79,7.9,MBA,2,7.8,F,35-44,Yes,Selected,2025-07-19T09:55:11.102102
+TEST-0186,Customer Success Manager,81,6.7,Bachelors,2,8.0,F,25-34,Yes,Selected,2025-07-20T10:11:22.102102
+TEST-0187,Technical Account Manager,85,8.6,Masters,1,8.4,M,35-44,Yes,Selected,2025-07-21T11:22:33.102102
+TEST-0188,Enterprise Account Executive,88,10.8,MBA,1,8.7,M,35-44,Yes,Selected,2025-07-22T12:33:44.102102
+TEST-0189,Strategic Account Manager,87,11.3,MBA,1,8.6,M,45-54,Yes,Selected,2025-07-23T13:44:55.102102
+TEST-0190,Partner Manager,83,9.6,MBA,2,8.2,F,35-44,Yes,Selected,2025-07-24T14:55:11.102102
+TEST-0191,Channel Manager,80,8.7,MBA,2,7.9,M,35-44,Yes,Selected,2025-07-25T15:11:22.102102
+TEST-0192,Alliance Manager,86,10.9,MBA,1,8.5,M,45-54,Yes,Selected,2025-07-26T16:22:33.102102
+TEST-0193,Business Development Manager,84,9.3,MBA,1,8.3,M,35-44,Yes,Selected,2025-07-27T09:33:44.102102
+TEST-0194,Partnerships Lead,88,11.7,MBA,1,8.7,F,35-44,Yes,Selected,2025-07-28T10:44:55.102102
+TEST-0195,VP of Sales,92,15.6,MBA,1,9.2,M,45-54,Yes,Selected,2025-07-29T11:55:11.102102
+TEST-0196,Chief Revenue Officer,94,18.4,MBA,1,9.4,M,45-54,Yes,Selected,2025-07-30T12:11:22.102102
+TEST-0197,Chief Marketing Officer,93,17.1,MBA,1,9.3,F,45-54,Yes,Selected,2025-07-31T13:22:33.102102
+TEST-0198,Chief Product Officer,95,16.8,Masters,1,9.5,M,45-54,Yes,Selected,2025-08-01T14:33:44.102102
+TEST-0199,Chief Technology Officer,96,19.3,PhD,1,9.6,M,45-54,Yes,Selected,2025-08-02T15:44:55.102102
+TEST-0200,Chief Executive Officer,98,22.7,MBA,1,9.8,M,55-64,Yes,Selected,2025-08-03T16:55:11.102102
+TEST-0201,Junior Developer,65,1.2,Bachelors,3,6.4,F,25-34,No,Rejected,2025-08-04T09:11:22.102102
+TEST-0202,Junior Developer,67,1.5,Bachelors,2,6.6,M,25-34,No,Rejected,2025-08-05T10:22:33.102102
+TEST-0203,Associate Developer,72,2.1,Bachelors,2,7.1,F,25-34,No,Rejected,2025-08-06T11:33:44.102102
+TEST-0204,Associate Developer,74,2.4,Bachelors,2,7.3,M,25-34,No,Rejected,2025-08-07T12:44:55.102102
+TEST-0205,Software Engineer I,78,2.9,Bachelors,1,7.7,F,25-34,No,Selected,2025-08-08T13:55:11.102102
+TEST-0206,Software Engineer I,80,3.2,Bachelors,1,7.9,M,25-34,No,Selected,2025-08-09T14:11:22.102102
+TEST-0207,Software Engineer II,84,4.8,Masters,1,8.3,M,25-34,No,Selected,2025-08-10T15:22:33.102102
+TEST-0208,Software Engineer II,83,4.5,Bachelors,1,8.2,F,25-34,No,Selected,2025-08-11T16:33:44.102102
+TEST-0209,Senior Software Engineer,88,7.3,Masters,1,8.7,M,35-44,Yes,Selected,2025-08-12T09:44:55.102102
+TEST-0210,Senior Software Engineer,87,6.9,Masters,1,8.6,F,25-34,Yes,Selected,2025-08-13T10:55:11.102102
+TEST-0211,Staff Software Engineer,91,9.8,Masters,1,9.0,M,35-44,Yes,Selected,2025-08-14T11:11:22.102102
+TEST-0212,Staff Software Engineer,90,9.2,Masters,1,8.9,F,35-44,Yes,Selected,2025-08-15T12:22:33.102102
+TEST-0213,Principal Software Engineer,94,12.6,PhD,1,9.4,M,45-54,Yes,Selected,2025-08-16T13:33:44.102102
+TEST-0214,Principal Software Engineer,93,11.9,Masters,1,9.3,F,45-54,Yes,Selected,2025-08-17T14:44:55.102102
+TEST-0215,Distinguished Engineer,96,16.4,PhD,1,9.6,M,45-54,Yes,Selected,2025-08-18T15:55:11.102102
+TEST-0216,Fellow,97,20.8,PhD,1,9.7,M,55-64,Yes,Selected,2025-08-19T16:11:22.102102
+TEST-0217,Engineering Manager,89,10.4,Masters,1,8.8,M,35-44,Yes,Selected,2025-08-20T09:22:33.102102
+TEST-0218,Engineering Manager,88,9.7,Masters,1,8.7,F,35-44,Yes,Selected,2025-08-21T10:33:44.102102
+TEST-0219,Senior Engineering Manager,92,13.2,Masters,1,9.2,M,45-54,Yes,Selected,2025-08-22T11:44:55.102102
+TEST-0220,Director of Engineering,93,15.7,Masters,1,9.3,M,45-54,Yes,Selected,2025-08-23T12:55:11.102102
+TEST-0221,Senior Director of Engineering,94,17.5,Masters,1,9.4,M,45-54,Yes,Selected,2025-08-24T13:11:22.102102
+TEST-0222,VP of Engineering,95,19.8,Masters,1,9.5,M,45-54,Yes,Selected,2025-08-25T14:22:33.102102
+TEST-0223,Senior VP of Engineering,96,21.3,PhD,1,9.6,M,55-64,Yes,Selected,2025-08-26T15:33:44.102102
+TEST-0224,Product Manager,82,5.9,MBA,1,8.1,F,25-34,Yes,Selected,2025-08-27T16:44:55.102102
+TEST-0225,Senior Product Manager,87,8.4,MBA,1,8.6,F,35-44,Yes,Selected,2025-08-28T09:55:11.102102
+TEST-0226,Principal Product Manager,91,11.6,MBA,1,9.0,F,35-44,Yes,Selected,2025-08-29T10:11:22.102102
+TEST-0227,Director of Product,92,14.3,MBA,1,9.2,F,45-54,Yes,Selected,2025-08-30T11:22:33.102102
+TEST-0228,VP of Product,94,17.9,MBA,1,9.4,M,45-54,Yes,Selected,2025-08-31T12:33:44.102102
+TEST-0229,Product Designer,78,3.7,Bachelors,1,7.7,F,25-34,No,Selected,2025-09-01T13:44:55.102102
+TEST-0230,Senior Product Designer,84,6.8,Masters,1,8.3,F,25-34,Yes,Selected,2025-09-02T14:55:11.102102
+TEST-0231,Lead Product Designer,88,9.5,Masters,1,8.7,F,35-44,Yes,Selected,2025-09-03T15:11:22.102102
+TEST-0232,Design Manager,86,10.8,Masters,1,8.5,F,35-44,Yes,Selected,2025-09-04T16:22:33.102102
+TEST-0233,Director of Design,90,13.9,Masters,1,8.9,F,45-54,Yes,Selected,2025-09-05T09:33:44.102102
+TEST-0234,VP of Design,92,16.2,Masters,1,9.2,F,45-54,Yes,Selected,2025-09-06T10:44:55.102102
+TEST-0235,UX Researcher,76,4.3,Masters,2,7.5,F,25-34,No,Rejected,2025-09-07T11:55:11.102102
+TEST-0236,Senior UX Researcher,82,7.1,PhD,1,8.1,F,35-44,Yes,Selected,2025-09-08T12:11:22.102102
+TEST-0237,Lead UX Researcher,87,9.8,PhD,1,8.6,F,35-44,Yes,Selected,2025-09-09T13:22:33.102102
+TEST-0238,Research Manager,85,11.4,PhD,1,8.4,F,45-54,Yes,Selected,2025-09-10T14:33:44.102102
+TEST-0239,Data Scientist,88,5.6,Masters,1,8.7,M,25-34,No,Selected,2025-09-11T15:44:55.102102
+TEST-0240,Senior Data Scientist,91,8.2,PhD,1,9.0,M,35-44,Yes,Selected,2025-09-12T16:55:11.102102
+TEST-0241,Principal Data Scientist,94,11.7,PhD,1,9.4,M,35-44,Yes,Selected,2025-09-13T09:11:22.102102
+TEST-0242,Staff Data Scientist,93,10.9,PhD,1,9.3,F,35-44,Yes,Selected,2025-09-14T10:22:33.102102
+TEST-0243,Data Science Manager,90,12.5,PhD,1,8.9,M,45-54,Yes,Selected,2025-09-15T11:33:44.102102
+TEST-0244,Director of Data Science,93,15.1,PhD,1,9.3,M,45-54,Yes,Selected,2025-09-16T12:44:55.102102
+TEST-0245,VP of Data Science,95,17.7,PhD,1,9.5,M,45-54,Yes,Selected,2025-09-17T13:55:11.102102
+TEST-0246,Machine Learning Engineer,87,5.2,Masters,1,8.6,M,25-34,No,Selected,2025-09-18T14:11:22.102102
+TEST-0247,Senior ML Engineer,90,7.9,PhD,1,8.9,M,35-44,Yes,Selected,2025-09-19T15:22:33.102102
+TEST-0248,Principal ML Engineer,93,10.6,PhD,1,9.3,M,35-44,Yes,Selected,2025-09-20T16:33:44.102102
+TEST-0249,ML Engineering Manager,91,12.1,PhD,1,9.1,M,45-54,Yes,Selected,2025-09-21T09:44:55.102102
+TEST-0250,Director of ML,94,14.8,PhD,1,9.4,M,45-54,Yes,Selected,2025-09-22T10:55:11.102102
+TEST-0251,DevOps Engineer,81,4.9,Bachelors,2,8.0,M,25-34,No,Selected,2025-09-23T11:11:22.102102
+TEST-0252,Senior DevOps Engineer,86,7.6,Masters,1,8.5,M,35-44,Yes,Selected,2025-09-24T12:22:33.102102
+TEST-0253,Staff DevOps Engineer,89,9.9,Masters,1,8.8,M,35-44,Yes,Selected,2025-09-25T13:33:44.102102
+TEST-0254,DevOps Manager,87,11.3,Masters,1,8.6,M,45-54,Yes,Selected,2025-09-26T14:44:55.102102
+TEST-0255,Director of DevOps,91,13.7,Masters,1,9.0,M,45-54,Yes,Selected,2025-09-27T15:55:11.102102
+TEST-0256,Platform Engineer,83,5.4,Bachelors,1,8.2,M,25-34,Yes,Selected,2025-09-28T16:11:22.102102
+TEST-0257,Senior Platform Engineer,88,8.1,Masters,1,8.7,M,35-44,Yes,Selected,2025-09-29T09:22:33.102102
+TEST-0258,Staff Platform Engineer,91,10.4,Masters,1,9.0,M,35-44,Yes,Selected,2025-09-30T10:33:44.102102
+TEST-0259,Platform Engineering Manager,89,12.2,Masters,1,8.8,M,45-54,Yes,Selected,2025-10-01T11:44:55.102102
+TEST-0260,Director of Platform,92,14.9,Masters,1,9.2,M,45-54,Yes,Selected,2025-10-02T12:55:11.102102
+TEST-0261,Security Engineer,84,6.1,Bachelors,1,8.3,M,25-34,No,Selected,2025-10-03T13:11:22.102102
+TEST-0262,Senior Security Engineer,88,8.7,Masters,1,8.7,M,35-44,Yes,Selected,2025-10-04T14:22:33.102102
+TEST-0263,Staff Security Engineer,91,11.2,Masters,1,9.0,M,35-44,Yes,Selected,2025-10-05T15:33:44.102102
+TEST-0264,Security Engineering Manager,89,13.1,Masters,1,8.8,M,45-54,Yes,Selected,2025-10-06T16:44:55.102102
+TEST-0265,Director of Security,93,15.9,Masters,1,9.3,M,45-54,Yes,Selected,2025-10-07T09:55:11.102102
+TEST-0266,VP of Security,95,18.2,Masters,1,9.5,M,45-54,Yes,Selected,2025-10-08T10:11:22.102102
+TEST-0267,Mobile Engineer,82,4.6,Bachelors,1,8.1,F,25-34,No,Selected,2025-10-09T11:22:33.102102
+TEST-0268,Senior Mobile Engineer,87,7.2,Masters,1,8.6,M,35-44,Yes,Selected,2025-10-10T12:33:44.102102
+TEST-0269,Staff Mobile Engineer,90,9.7,Masters,1,8.9,M,35-44,Yes,Selected,2025-10-11T13:44:55.102102
+TEST-0270,Mobile Engineering Manager,88,11.6,Masters,1,8.7,F,35-44,Yes,Selected,2025-10-12T14:55:11.102102
+TEST-0271,Director of Mobile,91,14.2,Masters,1,9.0,M,45-54,Yes,Selected,2025-10-13T15:11:22.102102
+TEST-0272,QA Engineer,73,3.8,Bachelors,2,7.2,F,25-34,No,Rejected,2025-10-14T16:22:33.102102
+TEST-0273,Senior QA Engineer,79,6.4,Bachelors,2,7.8,F,25-34,Yes,Selected,2025-10-15T09:33:44.102102
+TEST-0274,Staff QA Engineer,84,8.8,Masters,1,8.3,M,35-44,Yes,Selected,2025-10-16T10:44:55.102102
+TEST-0275,QA Manager,82,10.3,Masters,2,8.1,F,35-44,Yes,Selected,2025-10-17T11:55:11.102102
+TEST-0276,Director of QA,87,12.9,Masters,1,8.6,M,45-54,Yes,Selected,2025-10-18T12:11:22.102102
+TEST-0277,Test Automation Engineer,80,5.1,Bachelors,2,7.9,M,25-34,No,Selected,2025-10-19T13:22:33.102102
+TEST-0278,Senior Test Automation Engineer,85,7.8,Masters,1,8.4,M,35-44,Yes,Selected,2025-10-20T14:33:44.102102
+TEST-0279,Staff Test Automation Engineer,88,10.1,Masters,1,8.7,M,35-44,Yes,Selected,2025-10-21T15:44:55.102102
+TEST-0280,Test Automation Manager,86,11.9,Masters,1,8.5,M,45-54,Yes,Selected,2025-10-22T16:55:11.102102
+TEST-0281,Backend Engineer,79,4.2,Bachelors,2,7.8,M,25-34,No,Selected,2025-10-23T09:11:22.102102
+TEST-0282,Senior Backend Engineer,85,6.9,Masters,1,8.4,M,35-44,Yes,Selected,2025-10-24T10:22:33.102102
+TEST-0283,Staff Backend Engineer,89,9.3,Masters,1,8.8,M,35-44,Yes,Selected,2025-10-25T11:33:44.102102
+TEST-0284,Backend Engineering Manager,87,11.1,Masters,1,8.6,M,45-54,Yes,Selected,2025-10-26T12:44:55.102102
+TEST-0285,Frontend Engineer,78,3.9,Bachelors,2,7.7,F,25-34,No,Selected,2025-10-27T13:55:11.102102
+TEST-0286,Senior Frontend Engineer,84,6.6,Masters,1,8.3,F,35-44,Yes,Selected,2025-10-28T14:11:22.102102
+TEST-0287,Staff Frontend Engineer,88,9.1,Masters,1,8.7,M,35-44,Yes,Selected,2025-10-29T15:22:33.102102
+TEST-0288,Frontend Engineering Manager,86,10.7,Masters,1,8.5,F,35-44,Yes,Selected,2025-10-30T16:33:44.102102
+TEST-0289,Infrastructure Engineer,81,5.7,Bachelors,2,8.0,M,25-34,No,Selected,2025-10-31T09:44:55.102102
+TEST-0290,Senior Infrastructure Engineer,86,8.3,Masters,1,8.5,M,35-44,Yes,Selected,2025-11-01T10:55:11.102102
+TEST-0291,Staff Infrastructure Engineer,90,10.9,Masters,1,8.9,M,35-44,Yes,Selected,2025-11-02T11:11:22.102102
+TEST-0292,Infrastructure Manager,88,12.4,Masters,1,8.7,M,45-54,Yes,Selected,2025-11-03T12:22:33.102102
+TEST-0293,Director of Infrastructure,92,15.4,Masters,1,9.2,M,45-54,Yes,Selected,2025-11-04T13:33:44.102102
+TEST-0294,Site Reliability Engineer,85,6.2,Bachelors,1,8.4,M,25-34,Yes,Selected,2025-11-05T14:44:55.102102
+TEST-0295,Senior SRE,89,8.9,Masters,1,8.8,M,35-44,Yes,Selected,2025-11-06T15:55:11.102102
+TEST-0296,Staff SRE,92,11.5,Masters,1,9.2,M,35-44,Yes,Selected,2025-11-07T16:11:22.102102
+TEST-0297,SRE Manager,90,13.3,Masters,1,8.9,M,45-54,Yes,Selected,2025-11-08T09:22:33.102102
+TEST-0298,Director of SRE,93,16.1,Masters,1,9.3,M,45-54,Yes,Selected,2025-11-09T10:33:44.102102
+TEST-0299,Cloud Engineer,83,5.3,Bachelors,1,8.2,M,25-34,No,Selected,2025-11-10T11:44:55.102102
+TEST-0300,Senior Cloud Engineer,88,7.9,Masters,1,8.7,M,35-44,Yes,Selected,2025-11-11T12:55:11.102102
